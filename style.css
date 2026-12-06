@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{margin: 0; padding: 0;}
+
+body{
+    background-color: #FAF6F0;
+}
+header, img{
+    width: 100%;
+    background-color: #21140F;
+}
+#naveg{
+    display: flex;
+    padding: 1rem;
+    align-items: center;
+    justify-content: space-around;
+}
+.a-nav{
+    text-decoration: none;
+    color: #F4ECE1;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+a:hover{
+    color: #C88A35;
+}
+#nav{
+    display: flex;
+    gap: 2rem;
+}
+#logo-img{
+    width: 173px;
+    height: 50px;
+}
+
+main, #cardapio, #sobre{
+    padding: 45px 120px 70px;
+}
+main{
+    background-color: #F4ECE1;
+}
+#container-main{
+    display: flex;
+}
+h1{
+    font-family: "Playfair Display", serif;
+    font-size: 3rem;
+    color: #2B1E16;
+    margin-top: 4rem;
+}
+em{
+    color: #C88A35;
+}
+p{
+    font-family: "Poppins", sans-serif;
+    color: #5C3A21;
+    margin-top: 1.2rem;
+}
+#cardapio-bt{
+    padding: 1rem;
+    background-color: #C88A35;
+    border-color: #C88A35;
+    width: 30%;
+    border-radius: 20px;
+    color: #21140F;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    box-shadow: 10px 10px 10px #ccc;
+    margin-top: 1rem;
+
+}
+#img-main{
+    border-radius: 15px;
+    
+}
+
+h2{
+    font-family: "Playfair Display", serif; 
+    text-align: center;
+    color: #21140F;
+    font-size: 2.4rem;
+    margin-top: 1rem;
+}
+.p2{
+    text-align: center;
+    font-weight: 600;
+}
+.titulo2{
+    text-align: justify;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #C88A35;
+}
+h3{
+    font-family:"Playfair Display", serif;
+    color: #21140F;
+}
+#container-section{
+    display: flex;
+    gap: 1rem;
+}
+.card{
+    background-color: #ffff;
+    width: 32%;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px #ccc;
+}
+.card-text{
+    padding: 1rem;
+}
+.card img{
+    border-radius: 20px 20px 0 0;
+}
+.preco{
+    color: #C88A35;
+    font-size: 1.2rem;
+    font-style: italic;
+    font-weight: 700;
+}
+#sobre{
+    background-color: #21140F;
+}
+#sobre h2{
+    color: #FAF6F0;
+    text-align: left;
+}
+#sobre p{
+    color: #F4ECE1;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+ul{
+    list-style-type: disc;
+    list-style-position: inside;
+}
+li{
+    color: #FAF6F0;
+    font-family: "Poppins", sans-serif ;
+    margin-bottom: 1rem;
+}
+
+footer{
+    background-color: #000;
+    padding: 1.5rem;
+}
+footer p{
+    text-align: center;
+    color: #ffff;
+}
+footer a{
+    color: #C88A35;
+}
+/*cadastro*/
+#cadastro-main h1, #cadastro-main p{
+    text-align: center;
+}
+
+form{
+    margin:3rem auto;
+    background-color: #fff;
+    width: 500px;
+    padding: 2.5rem;
+    border-radius: 15px;
+    border: 1px solid #C88A35;
+}
+label, input,select, textarea{
+    font-family:"Poppins", sans-serif ;
+    font-size: 1rem;
+    width: 100%;
+    margin-bottom: 1rem;
+    color: #21140F;
+}
+input, select{
+    padding: 0.5rem;
+    background-color: #FAF6F0;
+    color: #5C3A21;
+    border: 0.5px solid #C88A35;
+    border-radius: 10px;
+}
+#form-bt{
+    display: flex;
+    gap: 1rem;
+}
+.botao1{
+    background-color: #C88A35;
+    margin-top: 10px;
+    color: #21140F;
+}
+.botao2{
+    background-color: #21140F;
+    color: #fff;
+    margin-top: 10px;
+}
+/*personalizar*/
+fieldset{
+    margin-bottom: 1rem;
+    padding: 15px;
+    border: 1px solid #F4ECE1;
+}
+legend{
+    font-family: "Playfair Display", serif;
+    color: #ab6539;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+input[type="radio"], input[type="checkbox"]{
+    width: 15px;
+}

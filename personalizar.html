@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalizar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header id="naveg">
+        <div id="logo">
+            <img id="logo-img" src="img/logo-dinda.png" alt="logo">
+        </div>
+        
+        <nav id="nav">
+            <a class="a-nav" href="index.html">Inicio</a>
+            <a class="a-nav" href="index.html#cardapio">Cardápio</a>
+            <a class="a-nav" href="index.html#sobre">Sobre</a>
+            <a class="a-nav" href="#">Personalizar</a>
+            <a class="a-nav"href="cadastro.html">Cadastro</a>
+        </nav>
+    </header>
+    <main>
+            <h1>Seu bolo do seu <em>jeitinho.</em></h1>
+            <p>Transforme sua ideia em um bolo especial. Defina o tamanho do bolo, a massa, o recheio e cada acabamento. </p>     
+    </main>
+    <section>
+        <form action="" id="form-perso">
+            <fieldset>
+                <legend>Defina o tamanho do bolo</legend>
+                <input type="radio" name="tamanho" id="padrao" value="P">
+                <label for="padrao">Padrão(10 fatias)</label><br>
+                <input type="radio" name="tamanho" id="medio" value="M">
+                <label for="medio">Médio(15 fatias)</label><br>
+                <input type="radio" name="tamanho" id="grande" value="G">
+                <label for="grande">Grande(25 fatias)</label>
+            </fieldset>
+            <label for="sabor">Escolha sabor da massa</label>
+            <select name="sabor" id="sabor">
+                <option value="baunilha">Baunilha</option>
+                <option value="chocolate">Chocolate</option>
+                <option value="red velvet">Red Velvet</option>
+                <option value="limao">Limão</option>
+            </select>
+            <label for="recheio">Escolha o recehio</label>
+            <select name="recheio" id="recheio">
+                <option value="sem">Sem recehio</option>
+                <option value="brigadeiro">Brigadeiro</option>
+                <option value="doce de leite">Doce de leite</option>
+                <option value="limao">Limão</option>
+            </select>
+            <label for="cobertura">Escolha a cobertura</label>
+            <select name="cobertura" id="cobertura">
+                <option value="chocolate">Ganache de chocolate</option>
+                <option value="chantiniho">Chantininho</option>
+                <option value="canela">Açúcar e canela</option>
+                <option value="frutas">Frutas vermelhas</option>
+            </select>
+            <fieldset>
+                <legend>Ingredientes extras</legend>
+                <input type="checkbox" name="extra" id="gotas" value="gotas">
+                <label for="gotas">Gotas de chocolate</label><br>
+                <input type="checkbox" name="extra" id="morg" value="morango">
+                <label for="morg">Morangos frescos</label><br>
+                <input type="checkbox" name="extra" id="coco" value="coco">
+                <label for="coco">Coco ralado</label><br>
+                <input type="checkbox" name="extra" id="noz" value="nozes">
+                <label for="noz">Nozes picadas</label>
+            </fieldset>
+            <label for="data">Data desejada para entrega:</label>
+            <input type="date" name="data" id="data">
+            <label for="">Mensagem</label>
+            <textarea name="mens" id="mens"></textarea>
+            <p>Preço estimado:  <em><b>R$50,00</b></em></p>
+            <input class="botao1" type="submit" value="Confirmar">
+            <input class="botao2" type="reset" value=" Cancelar" >
+        </form>
+    </section>
+</body>
+</html>
